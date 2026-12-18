@@ -1,0 +1,21 @@
+Hi,
+
+Here is the Joy Ride design and product overview.
+
+FIGMA (mobile — you already have this file)
+https://www.figma.com/design/j5li3yBFSrGPq5WzKP95uR/Joy-Ride-Mobile?node-id=1-2&t=Ci2bMUnftzC5jyof-1
+
+FULL UI KIT (passenger app + driver app + admin web) — open in Chrome, no login
+https://tasheayansa6.github.io/joyride-design/
+
+WEBSITE (professional Ethiopia landing)
+https://joyride2.vercel.app
+
+What we are building
+• Passenger app (Joy Ride) — request rides, pay ETB, Safety / Call 112
+• Driver app (Joy Ride Driver) — separate app, go online, earnings
+• Admin web — dashboard, driver KYC, SOS, payouts
+
+Happy to walk through it live.
+
+Thanks
