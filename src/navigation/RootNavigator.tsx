@@ -21,6 +21,7 @@ import { DriverEarnScreen } from '../screens/driver/DriverEarnScreen'
 import { DriverAccountScreen } from '../screens/driver/DriverAccountScreen'
 import { DriverDocsScreen } from '../screens/driver/DriverDocsScreen'
 import { DriverJobScreen } from '../screens/driver/DriverJobScreen'
+import { DriverJobsScreen } from '../screens/driver/DriverJobsScreen'
 import { colors } from '../theme'
 import type { DriverTabParamList, RootStackParamList, TabParamList } from './types'
 
@@ -101,7 +102,7 @@ function DriverTabs() {
       })}
     >
       <DriverTab.Screen name="DriverHome" component={DriverHomeScreen} options={{ title: 'Home' }} />
-      <DriverTab.Screen name="DriverJobs" component={DriverHomeScreen} options={{ title: 'Jobs' }} />
+      <DriverTab.Screen name="DriverJobs" component={DriverJobsScreen} options={{ title: 'Jobs' }} />
       <DriverTab.Screen name="DriverEarn" component={DriverEarnScreen} options={{ title: 'Earn' }} />
       <DriverTab.Screen name="DriverAccount" component={DriverAccountScreen} options={{ title: 'Account' }} />
     </DriverTab.Navigator>
