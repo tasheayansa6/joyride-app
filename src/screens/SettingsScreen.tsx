@@ -48,7 +48,7 @@ export function SettingsScreen({ navigation }: Props) {
         </View>
         <View style={styles.card}>
           <Text style={styles.brand}>Brand</Text>
-          <Text style={styles.meta}>Green #0A8F3C · Yellow #F5C518 · Plus Jakarta style</Text>
+          <Text style={styles.meta}>Purple #820076 · Pink #FF00BF · Plus Jakarta style</Text>
         </View>
       </ScrollView>
     </View>
