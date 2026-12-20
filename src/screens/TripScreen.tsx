@@ -87,8 +87,14 @@ export function TripScreen({ navigation, route }: Props) {
         />
         <SecondaryButton label="Safety" onPress={() => navigation.navigate('Safety')} />
         <PrimaryButton
-          label={phase === 'ontrip' ? 'End demo trip' : 'Cancel request'}
-          onPress={() => navigation.popToTop()}
+          label={phase === 'ontrip' ? 'End trip & rate' : 'Cancel request'}
+          onPress={() => {
+            if (phase === 'ontrip') {
+              navigation.replace('RateTrip', { destination, rideName, priceEtb })
+            } else {
+              navigation.popToTop()
+            }
+          }}
         />
       </View>
     </View>

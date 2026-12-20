@@ -23,20 +23,21 @@ export function WelcomeScreen({ navigation }: Props) {
 
       <View style={styles.copy}>
         <Text style={typography.brand}>joy ride</Text>
-        <Text style={styles.headline}>Move through Addis with confidence</Text>
+        <Text style={styles.headline}>Passenger app</Text>
         <Text style={styles.sub}>
-          Sign up to request rides, reserve ahead, and pay in ETB with TeleBirr or your bank.
+          One of two Joy Ride mobile apps. Book rides, pay in ETB, and stay safe. Drivers use a
+          separate Driver app.
         </Text>
       </View>
 
       <View style={styles.actions}>
-        <PrimaryButton label="Create account" onPress={() => navigation.navigate('SignUp')} />
+        <PrimaryButton label="Create passenger account" onPress={() => navigation.navigate('SignUp')} />
         <SecondaryButton label="Sign in" onPress={() => navigation.navigate('SignIn')} />
         <Pressable onPress={() => navigation.replace('Tabs')} accessibilityRole="button">
-          <Text style={styles.guest}>Continue as guest</Text>
+          <Text style={styles.guest}>Continue as guest rider</Text>
         </Pressable>
         <Pressable onPress={() => navigation.navigate('DriverWelcome')} accessibilityRole="button">
-          <Text style={styles.guest}>Open driver app</Text>
+          <Text style={styles.driverLink}>Open Driver app (separate role)</Text>
         </Pressable>
       </View>
     </View>
@@ -95,5 +96,11 @@ const styles = StyleSheet.create({
     color: colors.muted,
     textAlign: 'center',
     paddingVertical: spacing.md,
+  },
+  driverLink: {
+    ...typography.label,
+    color: colors.primary,
+    textAlign: 'center',
+    paddingVertical: spacing.sm,
   },
 })

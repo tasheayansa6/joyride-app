@@ -10,6 +10,7 @@ import { WalletScreen } from '../screens/WalletScreen'
 import { ProfileScreen } from '../screens/ProfileScreen'
 import { SelectRideScreen } from '../screens/SelectRideScreen'
 import { TripScreen } from '../screens/TripScreen'
+import { RateTripScreen } from '../screens/RateTripScreen'
 import { TripDetailScreen } from '../screens/TripDetailScreen'
 import { ReserveScreen } from '../screens/ReserveScreen'
 import { WelcomeScreen } from '../screens/WelcomeScreen'
@@ -144,6 +145,7 @@ export function RootNavigator() {
         <Stack.Screen name="Tabs" component={Tabs} />
         <Stack.Screen name="SelectRide" component={SelectRideScreen} />
         <Stack.Screen name="Trip" component={TripScreen} />
+        <Stack.Screen name="RateTrip" component={RateTripScreen} />
         <Stack.Screen name="TripDetail" component={TripDetailScreen} />
         <Stack.Screen name="Reserve" component={ReserveScreen} />
         <Stack.Screen name="SignIn" component={SignInScreen} />

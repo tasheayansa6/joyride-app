@@ -15,6 +15,11 @@ export type RootStackParamList = {
     priceEtb: number
     etaMin: number
   }
+  RateTrip: {
+    destination: string
+    rideName: string
+    priceEtb: number
+  }
   TripDetail: {
     from: string
     to: string

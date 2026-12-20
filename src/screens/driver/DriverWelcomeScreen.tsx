@@ -15,8 +15,11 @@ export function DriverWelcomeScreen({ navigation }: Props) {
         joy ride <Text style={styles.badge}>DRIVER</Text>
       </Text>
       <View style={styles.art} />
-      <Text style={styles.h1}>Earn on your schedule</Text>
-      <Text style={styles.sub}>Keep 100% of tips. Instant cash out to TeleBirr.</Text>
+      <Text style={styles.h1}>Driver app</Text>
+      <Text style={styles.sub}>
+        Separate from the passenger app. Go online, take jobs, cash out to TeleBirr. Keep 100% of
+        tips.
+      </Text>
       <View style={{ flex: 1 }} />
       <PrimaryButton label="Apply to drive" onPress={() => navigation.navigate('DriverApply')} />
       <SecondaryButton label="Driver sign in" onPress={() => navigation.replace('DriverTabs')} />
