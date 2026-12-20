@@ -1,30 +1,30 @@
 /**
- * Shared Joy Ride brand tokens — keep in sync with joyride2/src/index.css
- * Purple #820076 · Pink #FF00BF · Ink #1D0C17 · Soft #F3F3F1 · Lime #C8E66B
+ * Shared Joy Ride brand — inspired by Feres green + RIDE yellow.
+ * Keep in sync with joyride2/src/index.css
  */
 export const colors = {
-  primary: '#820076',
-  primaryDark: '#6b0061',
-  primarySoft: '#F8E8F5',
-  pink: '#FF00BF',
-  pinkHover: '#E000A8',
-  lime: '#C8E66B',
-  ok: '#12805C',
+  primary: '#0A8F3C',
+  primaryDark: '#087A33',
+  primarySoft: '#E6F6EC',
+  pink: '#F5C518',
+  pinkHover: '#E0B310',
+  lime: '#53D498',
+  ok: '#0A8F3C',
   okSoft: '#E8F8F1',
-  ink: '#1D0C17',
-  inkSoft: '#2A1520',
-  muted: '#5A4652',
-  mutedOnDark: '#D8C8D2',
-  mutedOnDarkDim: '#CAA',
-  line: '#E8E2E5',
+  ink: '#1A2B2E',
+  inkSoft: '#24363A',
+  muted: '#4A5C62',
+  mutedOnDark: '#C5D0D3',
+  mutedOnDarkDim: '#9AA8AD',
+  line: '#DCE5E2',
   surface: '#FFFFFF',
-  canvas: '#F3F3F1',
-  map: '#EDE8EB',
+  canvas: '#F0F7F2',
+  map: '#E4EEE8',
   danger: '#E31B23',
   dangerSoft: '#FDE8E8',
   warning: '#B54708',
   warningSoft: '#FFF4E0',
-  infoSoft: '#F8E8F5',
+  infoSoft: '#E6F6EC',
   white: '#FFFFFF',
   black: '#000000',
 } as const
@@ -38,7 +38,6 @@ export const spacing = {
   xxl: 48,
 } as const
 
-/** Match website: fields ~12, cards 16, sheets 24, pills full */
 export const radius = {
   sm: 12,
   md: 16,
@@ -99,6 +98,6 @@ export const typography = {
     fontSize: 28,
     fontWeight: '700' as const,
     letterSpacing: -0.5,
-    color: colors.pink,
+    color: colors.primary,
   },
 } as const
