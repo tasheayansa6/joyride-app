@@ -7,7 +7,7 @@ import { colors, radius, spacing, typography } from '../../theme'
 
 type Props = NativeStackScreenProps<
   RootStackParamList,
-  'Notifications' | 'OrderHistory' | 'CityRides' | 'SavedPlaces'
+  'Notifications' | 'OrderHistory' | 'CityRides' | 'SavedPlaces' | 'Help' | 'Settings'
 >
 
 const content = {
@@ -45,6 +45,24 @@ const content = {
       { title: 'Home', body: 'Bole Medhanialem area', meta: 'Saved' },
       { title: 'Work', body: 'Kazanchis · Office tower', meta: 'Saved' },
       { title: 'Airport', body: 'ADD · Terminal 2', meta: 'Saved' },
+    ],
+  },
+  Help: {
+    title: 'Help & support',
+    intro: 'Same topics as the website Help Center.',
+    items: [
+      { title: 'Fares & receipts', body: 'ETB quotes, TeleBirr, and trip receipts', meta: 'Passenger' },
+      { title: 'Lost item', body: 'We message the driver from this trip', meta: 'Passenger' },
+      { title: 'Safety & SOS', body: 'Share trip or call 112 from Safety', meta: 'Both apps' },
+    ],
+  },
+  Settings: {
+    title: 'Settings',
+    intro: 'Language, notifications, and account.',
+    items: [
+      { title: 'Language', body: 'English · አማርኛ', meta: 'App' },
+      { title: 'Notifications', body: 'Trips, promos, safety alerts', meta: 'On' },
+      { title: 'Appearance', body: 'Joy Ride purple / pink system', meta: 'Brand' },
     ],
   },
 } as const

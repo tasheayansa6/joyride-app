@@ -15,6 +15,9 @@ type ProfileRoute =
   | 'CityRides'
   | 'SavedPlaces'
   | 'Safety'
+  | 'Help'
+  | 'Settings'
+  | 'DriverWelcome'
 
 const primaryLinks: {
   icon: keyof typeof Ionicons.glyphMap
@@ -28,11 +31,14 @@ const primaryLinks: {
   { icon: 'shield-checkmark-outline', label: 'Safety', route: 'Safety' },
 ]
 
-const secondaryLinks = [
-  { icon: 'car-outline' as const, label: 'Become a driver' },
-  { icon: 'business-outline' as const, label: 'Joy Ride Business' },
-  { icon: 'help-circle-outline' as const, label: 'Help & support' },
-  { icon: 'settings-outline' as const, label: 'Settings' },
+const secondaryLinks: {
+  icon: keyof typeof Ionicons.glyphMap
+  label: string
+  route: ProfileRoute
+}[] = [
+  { icon: 'car-outline', label: 'Become a driver', route: 'DriverWelcome' },
+  { icon: 'help-circle-outline', label: 'Help & support', route: 'Help' },
+  { icon: 'settings-outline', label: 'Settings', route: 'Settings' },
 ]
 
 export function ProfileScreen() {
@@ -121,9 +127,7 @@ export function ProfileScreen() {
             <Pressable
               key={item.label}
               style={[styles.menuRow, index === secondaryLinks.length - 1 && styles.menuRowLast]}
-              onPress={() => {
-                if (item.label === 'Become a driver') navigation.navigate('DriverWelcome')
-              }}
+              onPress={() => navigation.navigate(item.route)}
             >
               <Ionicons name={item.icon} size={22} color={colors.primary} />
               <Text style={styles.menuText}>{item.label}</Text>

@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { StyleSheet, Text, View } from 'react-native'
+import { Alert, Pressable, StyleSheet, Text, View } from 'react-native'
 import { Ionicons } from '@expo/vector-icons'
 import { useSafeAreaInsets } from 'react-native-safe-area-context'
 import type { NativeStackScreenProps } from '@react-navigation/native-stack'
@@ -49,12 +49,18 @@ export function TripScreen({ navigation, route }: Props) {
             <Text style={styles.driverMeta}>Toyota Corolla · AA-3-XXXX · {rideName}</Text>
           </View>
           <View style={styles.actions}>
-            <View style={styles.roundBtn}>
+            <Pressable
+              style={styles.roundBtn}
+              onPress={() => Alert.alert('Call driver', 'Demo: masked number · +251 ••• •••')}
+            >
               <Ionicons name="call" size={18} color={colors.ink} />
-            </View>
-            <View style={styles.roundBtn}>
+            </Pressable>
+            <Pressable
+              style={styles.roundBtn}
+              onPress={() => Alert.alert('Message', 'Demo: in-app chat with your driver.')}
+            >
               <Ionicons name="chatbubble" size={18} color={colors.ink} />
-            </View>
+            </Pressable>
           </View>
         </View>
 
@@ -70,7 +76,16 @@ export function TripScreen({ navigation, route }: Props) {
           <Text style={styles.fareValue}>ETB {priceEtb}</Text>
         </View>
 
-        <SecondaryButton label="Share trip status" onPress={() => undefined} />
+        <SecondaryButton
+          label="Share trip status"
+          onPress={() =>
+            Alert.alert(
+              'Trip shared',
+              `Live location and ETA for ${destination} sent to your trusted contact.`,
+            )
+          }
+        />
+        <SecondaryButton label="Safety" onPress={() => navigation.navigate('Safety')} />
         <PrimaryButton
           label={phase === 'ontrip' ? 'End demo trip' : 'Cancel request'}
           onPress={() => navigation.popToTop()}

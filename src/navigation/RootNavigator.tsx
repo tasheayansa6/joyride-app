@@ -15,6 +15,7 @@ import { SignInScreen } from '../screens/SignInScreen'
 import { SignUpScreen } from '../screens/SignUpScreen'
 import { ProfileSubScreen } from '../screens/profile/ProfileSubScreen'
 import { SafetyScreen } from '../screens/SafetyScreen'
+import { WalletActionScreen } from '../screens/WalletActionScreen'
 import { DriverWelcomeScreen } from '../screens/driver/DriverWelcomeScreen'
 import { DriverHomeScreen } from '../screens/driver/DriverHomeScreen'
 import { DriverEarnScreen } from '../screens/driver/DriverEarnScreen'
@@ -137,6 +138,10 @@ export function RootNavigator() {
         <Stack.Screen name="CityRides" component={ProfileSubScreen} />
         <Stack.Screen name="SavedPlaces" component={ProfileSubScreen} />
         <Stack.Screen name="Safety" component={SafetyScreen} />
+        <Stack.Screen name="Help" component={ProfileSubScreen} />
+        <Stack.Screen name="Settings" component={ProfileSubScreen} />
+        <Stack.Screen name="AddFunds" component={WalletActionScreen} />
+        <Stack.Screen name="SendFunds" component={WalletActionScreen} />
         <Stack.Screen name="DriverWelcome" component={DriverWelcomeScreen} />
         <Stack.Screen name="DriverTabs" component={DriverTabs} />
         <Stack.Screen name="DriverJob" component={DriverJobScreen} />

@@ -20,6 +20,10 @@ export type RootStackParamList = {
   CityRides: undefined
   SavedPlaces: undefined
   Safety: undefined
+  Help: undefined
+  Settings: undefined
+  AddFunds: undefined
+  SendFunds: undefined
   DriverWelcome: undefined
   DriverTabs: undefined
   DriverJob: undefined

@@ -11,6 +11,8 @@ const rows = [
   { icon: 'star-outline' as const, label: 'Rating 4.97', route: 'DriverDocs' as const },
   { icon: 'document-text-outline' as const, label: 'Documents', route: 'DriverDocs' as const },
   { icon: 'shield-checkmark-outline' as const, label: 'Safety', route: 'Safety' as const },
+  { icon: 'help-circle-outline' as const, label: 'Help', route: 'Help' as const },
+  { icon: 'settings-outline' as const, label: 'Settings', route: 'Settings' as const },
 ]
 
 export function DriverAccountScreen() {
