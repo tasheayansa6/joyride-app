@@ -18,8 +18,9 @@ export function DriverWelcomeScreen({ navigation }: Props) {
       <Text style={styles.h1}>Earn on your schedule</Text>
       <Text style={styles.sub}>Keep 100% of tips. Instant cash out to TeleBirr.</Text>
       <View style={{ flex: 1 }} />
-      <PrimaryButton label="Apply to drive" onPress={() => navigation.replace('DriverTabs')} />
+      <PrimaryButton label="Apply to drive" onPress={() => navigation.navigate('DriverApply')} />
       <SecondaryButton label="Driver sign in" onPress={() => navigation.replace('DriverTabs')} />
+      <SecondaryButton label="Back to passenger" onPress={() => navigation.goBack()} />
     </View>
   )
 }

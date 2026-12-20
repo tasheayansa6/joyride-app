@@ -1,11 +1,15 @@
-import { ScrollView, StyleSheet, Text, View } from 'react-native'
+import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native'
 import { Ionicons } from '@expo/vector-icons'
+import { useNavigation } from '@react-navigation/native'
+import type { NativeStackNavigationProp } from '@react-navigation/native-stack'
 import { useSafeAreaInsets } from 'react-native-safe-area-context'
 import { trips } from '../data'
+import type { RootStackParamList } from '../navigation/types'
 import { colors, radius, spacing, typography } from '../theme'
 
 export function ActivityScreen() {
   const insets = useSafeAreaInsets()
+  const navigation = useNavigation<NativeStackNavigationProp<RootStackParamList>>()
 
   return (
     <ScrollView
@@ -20,7 +24,20 @@ export function ActivityScreen() {
       <Text style={styles.sub}>Your recent Joy Ride trips</Text>
 
       {trips.map((trip) => (
-        <View key={trip.id} style={styles.card}>
+        <Pressable
+          key={trip.id}
+          style={styles.card}
+          onPress={() =>
+            navigation.navigate('TripDetail', {
+              from: trip.from,
+              to: trip.to,
+              when: trip.when,
+              priceEtb: trip.priceEtb,
+              type: trip.type,
+              status: trip.status,
+            })
+          }
+        >
           <View style={styles.icon}>
             <Ionicons name="navigate" size={20} color={colors.primary} />
           </View>
@@ -36,7 +53,7 @@ export function ActivityScreen() {
             <Text style={styles.price}>ETB {trip.priceEtb}</Text>
             <Text style={styles.status}>{trip.status}</Text>
           </View>
-        </View>
+        </Pressable>
       ))}
     </ScrollView>
   )

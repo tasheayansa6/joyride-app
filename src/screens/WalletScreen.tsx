@@ -43,9 +43,7 @@ export function WalletScreen() {
           <Pressable
             key={method}
             style={styles.method}
-            onPress={() =>
-              Alert.alert(method, 'Demo: manage this payment method in a later build.')
-            }
+            onPress={() => navigation.navigate('PaymentMethods')}
           >
             <Text style={styles.methodText}>{method}</Text>
             <Text style={styles.methodAction}>Manage</Text>

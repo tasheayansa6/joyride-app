@@ -10,19 +10,32 @@ import { WalletScreen } from '../screens/WalletScreen'
 import { ProfileScreen } from '../screens/ProfileScreen'
 import { SelectRideScreen } from '../screens/SelectRideScreen'
 import { TripScreen } from '../screens/TripScreen'
+import { TripDetailScreen } from '../screens/TripDetailScreen'
+import { ReserveScreen } from '../screens/ReserveScreen'
 import { WelcomeScreen } from '../screens/WelcomeScreen'
 import { SignInScreen } from '../screens/SignInScreen'
 import { SignUpScreen } from '../screens/SignUpScreen'
 import { ProfileSubScreen } from '../screens/profile/ProfileSubScreen'
 import { SafetyScreen } from '../screens/SafetyScreen'
 import { WalletActionScreen } from '../screens/WalletActionScreen'
+import { EditProfileScreen } from '../screens/EditProfileScreen'
+import { PaymentMethodsScreen } from '../screens/PaymentMethodsScreen'
+import { PromoScreen } from '../screens/PromoScreen'
+import { SettingsScreen } from '../screens/SettingsScreen'
 import { DriverWelcomeScreen } from '../screens/driver/DriverWelcomeScreen'
+import { DriverApplyScreen } from '../screens/driver/DriverApplyScreen'
 import { DriverHomeScreen } from '../screens/driver/DriverHomeScreen'
 import { DriverEarnScreen } from '../screens/driver/DriverEarnScreen'
 import { DriverAccountScreen } from '../screens/driver/DriverAccountScreen'
 import { DriverDocsScreen } from '../screens/driver/DriverDocsScreen'
 import { DriverJobScreen } from '../screens/driver/DriverJobScreen'
 import { DriverJobsScreen } from '../screens/driver/DriverJobsScreen'
+import { DriverActiveTripScreen } from '../screens/driver/DriverActiveTripScreen'
+import { DriverCashOutScreen } from '../screens/driver/DriverCashOutScreen'
+import { DriverPayoutsScreen } from '../screens/driver/DriverPayoutsScreen'
+import { DriverRatingScreen } from '../screens/driver/DriverRatingScreen'
+import { DriverVehicleScreen } from '../screens/driver/DriverVehicleScreen'
+import { DriverInboxScreen } from '../screens/driver/DriverInboxScreen'
 import { colors } from '../theme'
 import type { DriverTabParamList, RootStackParamList, TabParamList } from './types'
 
@@ -131,6 +144,8 @@ export function RootNavigator() {
         <Stack.Screen name="Tabs" component={Tabs} />
         <Stack.Screen name="SelectRide" component={SelectRideScreen} />
         <Stack.Screen name="Trip" component={TripScreen} />
+        <Stack.Screen name="TripDetail" component={TripDetailScreen} />
+        <Stack.Screen name="Reserve" component={ReserveScreen} />
         <Stack.Screen name="SignIn" component={SignInScreen} />
         <Stack.Screen name="SignUp" component={SignUpScreen} />
         <Stack.Screen name="Notifications" component={ProfileSubScreen} />
@@ -139,13 +154,23 @@ export function RootNavigator() {
         <Stack.Screen name="SavedPlaces" component={ProfileSubScreen} />
         <Stack.Screen name="Safety" component={SafetyScreen} />
         <Stack.Screen name="Help" component={ProfileSubScreen} />
-        <Stack.Screen name="Settings" component={ProfileSubScreen} />
+        <Stack.Screen name="Settings" component={SettingsScreen} />
+        <Stack.Screen name="EditProfile" component={EditProfileScreen} />
+        <Stack.Screen name="PaymentMethods" component={PaymentMethodsScreen} />
+        <Stack.Screen name="Promos" component={PromoScreen} />
         <Stack.Screen name="AddFunds" component={WalletActionScreen} />
         <Stack.Screen name="SendFunds" component={WalletActionScreen} />
         <Stack.Screen name="DriverWelcome" component={DriverWelcomeScreen} />
+        <Stack.Screen name="DriverApply" component={DriverApplyScreen} />
         <Stack.Screen name="DriverTabs" component={DriverTabs} />
         <Stack.Screen name="DriverJob" component={DriverJobScreen} />
+        <Stack.Screen name="DriverActiveTrip" component={DriverActiveTripScreen} />
         <Stack.Screen name="DriverDocs" component={DriverDocsScreen} />
+        <Stack.Screen name="DriverCashOut" component={DriverCashOutScreen} />
+        <Stack.Screen name="DriverPayouts" component={DriverPayoutsScreen} />
+        <Stack.Screen name="DriverRating" component={DriverRatingScreen} />
+        <Stack.Screen name="DriverVehicle" component={DriverVehicleScreen} />
+        <Stack.Screen name="DriverInbox" component={DriverInboxScreen} />
       </Stack.Navigator>
     </NavigationContainer>
   )

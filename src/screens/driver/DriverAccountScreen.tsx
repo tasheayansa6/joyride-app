@@ -8,8 +8,11 @@ import type { RootStackParamList } from '../../navigation/types'
 import { colors, radius, spacing, typography } from '../../theme'
 
 const rows = [
-  { icon: 'star-outline' as const, label: 'Rating 4.97', route: 'DriverDocs' as const },
+  { icon: 'star-outline' as const, label: 'Rating 4.97', route: 'DriverRating' as const },
+  { icon: 'car-outline' as const, label: 'Vehicle', route: 'DriverVehicle' as const },
   { icon: 'document-text-outline' as const, label: 'Documents', route: 'DriverDocs' as const },
+  { icon: 'mail-outline' as const, label: 'Inbox', route: 'DriverInbox' as const },
+  { icon: 'wallet-outline' as const, label: 'Payouts', route: 'DriverPayouts' as const },
   { icon: 'shield-checkmark-outline' as const, label: 'Safety', route: 'Safety' as const },
   { icon: 'help-circle-outline' as const, label: 'Help', route: 'Help' as const },
   { icon: 'settings-outline' as const, label: 'Settings', route: 'Settings' as const },

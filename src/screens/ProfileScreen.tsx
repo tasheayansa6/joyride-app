@@ -17,6 +17,9 @@ type ProfileRoute =
   | 'Safety'
   | 'Help'
   | 'Settings'
+  | 'EditProfile'
+  | 'PaymentMethods'
+  | 'Promos'
   | 'DriverWelcome'
 
 const primaryLinks: {
@@ -24,8 +27,11 @@ const primaryLinks: {
   label: string
   route: ProfileRoute
 }[] = [
+  { icon: 'person-outline', label: 'Personal info', route: 'EditProfile' },
   { icon: 'notifications-outline', label: 'Notifications', route: 'Notifications' },
   { icon: 'receipt-outline', label: 'Order history', route: 'OrderHistory' },
+  { icon: 'card-outline', label: 'Payment methods', route: 'PaymentMethods' },
+  { icon: 'pricetag-outline', label: 'Promos', route: 'Promos' },
   { icon: 'map-outline', label: 'City rides', route: 'CityRides' },
   { icon: 'bookmark-outline', label: 'Saved places', route: 'SavedPlaces' },
   { icon: 'shield-checkmark-outline', label: 'Safety', route: 'Safety' },

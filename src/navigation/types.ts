@@ -15,6 +15,15 @@ export type RootStackParamList = {
     priceEtb: number
     etaMin: number
   }
+  TripDetail: {
+    from: string
+    to: string
+    when: string
+    priceEtb: number
+    type: string
+    status: string
+  }
+  Reserve: undefined
   Notifications: undefined
   OrderHistory: undefined
   CityRides: undefined
@@ -22,12 +31,22 @@ export type RootStackParamList = {
   Safety: undefined
   Help: undefined
   Settings: undefined
+  EditProfile: undefined
+  PaymentMethods: undefined
+  Promos: undefined
   AddFunds: undefined
   SendFunds: undefined
   DriverWelcome: undefined
+  DriverApply: undefined
   DriverTabs: undefined
   DriverJob: undefined
+  DriverActiveTrip: undefined
   DriverDocs: undefined
+  DriverCashOut: undefined
+  DriverPayouts: undefined
+  DriverRating: undefined
+  DriverVehicle: undefined
+  DriverInbox: undefined
 }
 
 export type DriverTabParamList = {

@@ -20,7 +20,7 @@ export function DriverJobScreen({ navigation }: Props) {
           <Pressable style={styles.ghost} onPress={() => navigation.goBack()}>
             <Text style={styles.ghostText}>Decline</Text>
           </Pressable>
-          <Pressable style={styles.accept} onPress={() => navigation.replace('DriverTabs')}>
+          <Pressable style={styles.accept} onPress={() => navigation.replace('DriverActiveTrip')}>
             <Text style={styles.acceptText}>Accept</Text>
           </Pressable>
         </View>

@@ -7,7 +7,7 @@ import { colors, radius, spacing, typography } from '../../theme'
 
 type Props = NativeStackScreenProps<
   RootStackParamList,
-  'Notifications' | 'OrderHistory' | 'CityRides' | 'SavedPlaces' | 'Help' | 'Settings'
+  'Notifications' | 'OrderHistory' | 'CityRides' | 'SavedPlaces' | 'Help'
 >
 
 const content = {
@@ -54,15 +54,6 @@ const content = {
       { title: 'Fares & receipts', body: 'ETB quotes, TeleBirr, and trip receipts', meta: 'Passenger' },
       { title: 'Lost item', body: 'We message the driver from this trip', meta: 'Passenger' },
       { title: 'Safety & SOS', body: 'Share trip or call 112 from Safety', meta: 'Both apps' },
-    ],
-  },
-  Settings: {
-    title: 'Settings',
-    intro: 'Language, notifications, and account.',
-    items: [
-      { title: 'Language', body: 'English · አማርኛ', meta: 'App' },
-      { title: 'Notifications', body: 'Trips, promos, safety alerts', meta: 'On' },
-      { title: 'Appearance', body: 'Joy Ride purple / pink system', meta: 'Brand' },
     ],
   },
 } as const

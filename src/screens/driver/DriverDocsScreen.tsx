@@ -1,6 +1,9 @@
-import { ScrollView, StyleSheet, Text, View } from 'react-native'
+import { Alert, ScrollView, StyleSheet, Text, View } from 'react-native'
+import { useNavigation } from '@react-navigation/native'
+import type { NativeStackNavigationProp } from '@react-navigation/native-stack'
 import { useSafeAreaInsets } from 'react-native-safe-area-context'
 import { PrimaryButton } from '../../components/ui'
+import type { RootStackParamList } from '../../navigation/types'
 import { colors, radius, spacing, typography } from '../../theme'
 
 const docs = [
@@ -12,6 +15,7 @@ const docs = [
 
 export function DriverDocsScreen() {
   const insets = useSafeAreaInsets()
+  const navigation = useNavigation<NativeStackNavigationProp<RootStackParamList>>()
   return (
     <ScrollView
       style={styles.root}
@@ -27,7 +31,13 @@ export function DriverDocsScreen() {
           </View>
         ))}
       </View>
-      <PrimaryButton label="Continue" onPress={() => {}} />
+      <PrimaryButton
+        label="Go online"
+        onPress={() => {
+          Alert.alert('Submitted', 'KYC queued for admin review. You can go online in demo mode.')
+          navigation.replace('DriverTabs')
+        }}
+      />
     </ScrollView>
   )
 }

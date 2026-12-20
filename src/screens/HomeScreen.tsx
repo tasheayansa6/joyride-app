@@ -77,9 +77,25 @@ export function HomeScreen() {
             contentContainerStyle={styles.chips}
           >
             <Chip label="Now" active />
-            <Chip label="Reserve" />
-            <Chip label="Airport" />
-            <Chip label="Work" />
+            <Pressable onPress={() => navigation.navigate('Reserve')}>
+              <Chip label="Reserve" />
+            </Pressable>
+            <Pressable
+              onPress={() => {
+                setDestination('Bole Airport')
+                goBook('Bole Airport')
+              }}
+            >
+              <Chip label="Airport" />
+            </Pressable>
+            <Pressable
+              onPress={() => {
+                setDestination('Work · Kazanchis')
+                goBook('Work · Kazanchis')
+              }}
+            >
+              <Chip label="Work" />
+            </Pressable>
           </ScrollView>
 
           <Text style={styles.recentLabel}>Recent</Text>

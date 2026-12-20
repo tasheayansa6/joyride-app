@@ -1,10 +1,14 @@
 import { ScrollView, StyleSheet, Text, View } from 'react-native'
+import { useNavigation } from '@react-navigation/native'
+import type { NativeStackNavigationProp } from '@react-navigation/native-stack'
 import { useSafeAreaInsets } from 'react-native-safe-area-context'
-import { PrimaryButton } from '../../components/ui'
+import { PrimaryButton, SecondaryButton } from '../../components/ui'
+import type { RootStackParamList } from '../../navigation/types'
 import { colors, radius, spacing, typography } from '../../theme'
 
 export function DriverEarnScreen() {
   const insets = useSafeAreaInsets()
+  const navigation = useNavigation<NativeStackNavigationProp<RootStackParamList>>()
   return (
     <ScrollView
       style={styles.root}
@@ -16,7 +20,8 @@ export function DriverEarnScreen() {
         <Text style={styles.amount}>ETB 8,640</Text>
         <Text style={styles.tiny}>32 trips · 18h online</Text>
       </View>
-      <PrimaryButton label="Cash out to TeleBirr" onPress={() => {}} />
+      <PrimaryButton label="Cash out to TeleBirr" onPress={() => navigation.navigate('DriverCashOut')} />
+      <SecondaryButton label="Payout history" onPress={() => navigation.navigate('DriverPayouts')} />
       <Text style={styles.label}>Breakdown</Text>
       <View style={styles.card}>
         <Row k="Fares" v="ETB 7,900" />
