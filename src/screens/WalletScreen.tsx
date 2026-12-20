@@ -2,7 +2,7 @@ import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native'
 import { useNavigation } from '@react-navigation/native'
 import type { NativeStackNavigationProp } from '@react-navigation/native-stack'
 import { useSafeAreaInsets } from 'react-native-safe-area-context'
-import { PrimaryButton, SecondaryButton } from '../components/ui'
+import { PageTitle, PrimaryButton, SecondaryButton } from '../components/ui'
 import { user } from '../data'
 import type { RootStackParamList } from '../navigation/types'
 import { colors, radius, spacing, typography } from '../theme'
@@ -21,7 +21,7 @@ export function WalletScreen() {
         gap: spacing.lg,
       }}
     >
-      <Text style={styles.title}>Wallet</Text>
+      <PageTitle>Wallet</PageTitle>
       <View style={styles.balanceCard}>
         <Text style={styles.balanceLabel}>Available balance</Text>
         <Text style={styles.balanceValue}>ETB {user.walletEtb.toLocaleString()}</Text>
@@ -56,7 +56,6 @@ export function WalletScreen() {
 
 const styles = StyleSheet.create({
   root: { flex: 1, backgroundColor: colors.canvas },
-  title: { ...typography.display, fontSize: 32, color: colors.ink },
   balanceCard: {
     backgroundColor: colors.ink,
     borderRadius: radius.lg,

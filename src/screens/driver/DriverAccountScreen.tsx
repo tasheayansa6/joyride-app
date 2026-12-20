@@ -3,7 +3,7 @@ import { Ionicons } from '@expo/vector-icons'
 import { useNavigation } from '@react-navigation/native'
 import type { NativeStackNavigationProp } from '@react-navigation/native-stack'
 import { useSafeAreaInsets } from 'react-native-safe-area-context'
-import { SecondaryButton } from '../../components/ui'
+import { PageTitle, SecondaryButton } from '../../components/ui'
 import type { RootStackParamList } from '../../navigation/types'
 import { colors, radius, spacing, typography } from '../../theme'
 
@@ -27,7 +27,7 @@ export function DriverAccountScreen() {
       style={styles.root}
       contentContainerStyle={{ padding: spacing.lg, paddingTop: insets.top + spacing.lg, gap: spacing.md }}
     >
-      <Text style={styles.h1}>Account</Text>
+      <PageTitle>Account</PageTitle>
       <View style={styles.hero}>
         <View style={styles.avatar}>
           <Text style={styles.av}>DK</Text>
@@ -53,7 +53,6 @@ export function DriverAccountScreen() {
 
 const styles = StyleSheet.create({
   root: { flex: 1, backgroundColor: colors.canvas },
-  h1: { ...typography.display, fontSize: 32, color: colors.ink },
   hero: {
     flexDirection: 'row',
     alignItems: 'center',

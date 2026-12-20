@@ -41,7 +41,7 @@ const styles = StyleSheet.create({
   },
   eyebrow: { ...typography.caption, color: colors.lime, letterSpacing: 0.8 },
   title: { ...typography.display, fontSize: 28, color: colors.white },
-  meta: { ...typography.body, color: '#d8c8d2' },
+  meta: { ...typography.body, color: colors.mutedOnDark },
   price: { ...typography.display, color: colors.lime, marginVertical: spacing.sm },
   row: { flexDirection: 'row', gap: spacing.md, marginTop: spacing.sm },
   ghost: {
@@ -49,7 +49,7 @@ const styles = StyleSheet.create({
     height: 52,
     borderRadius: radius.md,
     borderWidth: 1,
-    borderColor: '#444',
+    borderColor: colors.muted,
     alignItems: 'center',
     justifyContent: 'center',
   },

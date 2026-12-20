@@ -8,7 +8,7 @@ import { colors, radius, spacing, typography } from '../theme'
 
 type Props = NativeStackScreenProps<RootStackParamList, 'Safety'>
 
-const STICKER = '#C8E66B'
+const STICKER = colors.lime
 
 const protections: {
   title: string
@@ -164,7 +164,7 @@ const styles = StyleSheet.create({
   emergencyBtn: {
     height: 58,
     borderRadius: 16,
-    backgroundColor: '#E31B23',
+    backgroundColor: colors.danger,
     flexDirection: 'row',
     alignItems: 'center',
     justifyContent: 'center',

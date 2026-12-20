@@ -4,7 +4,7 @@ import { useNavigation } from '@react-navigation/native'
 import type { NativeStackNavigationProp } from '@react-navigation/native-stack'
 import { useSafeAreaInsets } from 'react-native-safe-area-context'
 import { useAuth } from '../auth/AuthContext'
-import { PrimaryButton, SecondaryButton } from '../components/ui'
+import { PageTitle, PrimaryButton, SecondaryButton } from '../components/ui'
 import { user as demoUser } from '../data'
 import type { RootStackParamList } from '../navigation/types'
 import { colors, radius, spacing, typography } from '../theme'
@@ -71,7 +71,7 @@ export function ProfileScreen() {
         gap: spacing.lg,
       }}
     >
-      <Text style={styles.title}>Profile</Text>
+      <PageTitle>Profile</PageTitle>
 
       <View style={styles.hero}>
         <View style={styles.avatar}>
@@ -158,7 +158,6 @@ export function ProfileScreen() {
 
 const styles = StyleSheet.create({
   root: { flex: 1, backgroundColor: colors.canvas },
-  title: { ...typography.display, fontSize: 32, color: colors.ink },
   hero: {
     flexDirection: 'row',
     alignItems: 'center',

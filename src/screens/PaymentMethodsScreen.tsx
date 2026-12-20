@@ -69,7 +69,7 @@ const styles = StyleSheet.create({
     ...typography.caption,
     color: colors.ok,
     fontWeight: '700',
-    backgroundColor: '#e8f8f1',
+    backgroundColor: colors.okSoft,
     paddingHorizontal: 8,
     paddingVertical: 4,
     borderRadius: 999,

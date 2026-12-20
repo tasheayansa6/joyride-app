@@ -32,7 +32,7 @@ export function HomeScreen() {
       <View style={[styles.topBar, { paddingTop: insets.top + spacing.sm }]}>
         <View>
           <Text style={styles.hello}>Good afternoon</Text>
-          <Text style={styles.brand}>joy ride</Text>
+          <Text style={typography.brand}>joy ride</Text>
         </View>
         <Pressable
           accessibilityRole="button"
@@ -146,7 +146,6 @@ const styles = StyleSheet.create({
     zIndex: 2,
   },
   hello: { ...typography.caption, color: colors.muted },
-  brand: { ...typography.title, color: colors.pink, fontWeight: '700' },
   avatar: {
     width: 44,
     height: 44,

@@ -3,6 +3,7 @@ import { useNavigation } from '@react-navigation/native'
 import type { NativeStackNavigationProp } from '@react-navigation/native-stack'
 import { useSafeAreaInsets } from 'react-native-safe-area-context'
 import type { RootStackParamList } from '../../navigation/types'
+import { PageTitle } from '../../components/ui'
 import { colors, radius, spacing, typography } from '../../theme'
 
 const jobs = [
@@ -20,7 +21,7 @@ export function DriverJobsScreen() {
       style={styles.root}
       contentContainerStyle={{ padding: spacing.lg, paddingTop: insets.top + spacing.lg, gap: spacing.md }}
     >
-      <Text style={styles.h1}>Jobs</Text>
+      <PageTitle>Jobs</PageTitle>
       <Text style={styles.sub}>Nearby requests in Addis Ababa.</Text>
       {jobs.map((job) => (
         <Pressable key={job.id} style={styles.card} onPress={() => navigation.navigate('DriverJob')}>
@@ -35,7 +36,6 @@ export function DriverJobsScreen() {
 
 const styles = StyleSheet.create({
   root: { flex: 1, backgroundColor: colors.canvas },
-  h1: { ...typography.display, fontSize: 32, color: colors.ink },
   sub: { ...typography.body, color: colors.muted, marginTop: -8 },
   card: {
     backgroundColor: colors.surface,

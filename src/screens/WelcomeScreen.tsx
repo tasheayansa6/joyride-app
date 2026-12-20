@@ -22,7 +22,7 @@ export function WelcomeScreen({ navigation }: Props) {
       </View>
 
       <View style={styles.copy}>
-        <Text style={styles.logo}>joy ride</Text>
+        <Text style={typography.brand}>joy ride</Text>
         <Text style={styles.headline}>Move through Addis with confidence</Text>
         <Text style={styles.sub}>
           Sign up to request rides, reserve ahead, and pay in ETB with TeleBirr or your bank.
@@ -87,8 +87,7 @@ const styles = StyleSheet.create({
   previewEyebrow: { ...typography.caption, color: colors.pink, textTransform: 'uppercase', letterSpacing: 0.8 },
   previewTitle: { ...typography.headline, color: colors.ink },
   copy: { gap: spacing.sm, marginTop: spacing.lg },
-  logo: { ...typography.title, color: colors.pink, fontSize: 28 },
-  headline: { ...typography.display, fontSize: 30, lineHeight: 36, color: colors.ink },
+  headline: { ...typography.display, color: colors.ink },
   sub: { ...typography.body, color: colors.muted },
   actions: { gap: spacing.sm, marginTop: spacing.lg },
   guest: {

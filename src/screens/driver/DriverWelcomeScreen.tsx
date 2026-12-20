@@ -11,7 +11,7 @@ export function DriverWelcomeScreen({ navigation }: Props) {
   const insets = useSafeAreaInsets()
   return (
     <View style={[styles.root, { paddingTop: insets.top + spacing.lg, paddingBottom: insets.bottom + spacing.lg }]}>
-      <Text style={styles.logo}>
+      <Text style={typography.brand}>
         joy ride <Text style={styles.badge}>DRIVER</Text>
       </Text>
       <View style={styles.art} />
@@ -27,7 +27,6 @@ export function DriverWelcomeScreen({ navigation }: Props) {
 
 const styles = StyleSheet.create({
   root: { flex: 1, backgroundColor: colors.canvas, paddingHorizontal: spacing.lg, gap: spacing.md },
-  logo: { ...typography.title, color: colors.pink, fontSize: 28 },
   badge: {
     ...typography.caption,
     color: colors.lime,
@@ -39,6 +38,6 @@ const styles = StyleSheet.create({
     borderRadius: radius.xl,
     backgroundColor: colors.primary,
   },
-  h1: { ...typography.display, fontSize: 30, color: colors.ink },
+  h1: { ...typography.display, color: colors.ink },
   sub: { ...typography.body, color: colors.muted },
 })

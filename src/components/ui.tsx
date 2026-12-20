@@ -13,6 +13,15 @@ export function Screen({ children, style }: { children: React.ReactNode; style?:
   return <View style={[styles.screen, style]}>{children}</View>
 }
 
+/** Page H1 — same weight/size language as website section titles on mobile */
+export function PageTitle({ children }: { children: string }) {
+  return <Text style={styles.pageTitle}>{children}</Text>
+}
+
+export function Card({ children, style }: { children: React.ReactNode; style?: ViewStyle }) {
+  return <View style={[styles.card, style]}>{children}</View>
+}
+
 export function PrimaryButton({
   label,
   onPress,
@@ -92,8 +101,19 @@ const styles = StyleSheet.create({
     flex: 1,
     backgroundColor: colors.canvas,
   },
+  pageTitle: {
+    ...typography.display,
+    color: colors.ink,
+  },
+  card: {
+    backgroundColor: colors.surface,
+    borderRadius: radius.md,
+    borderWidth: 1,
+    borderColor: colors.line,
+    padding: spacing.md,
+  },
   primaryBtn: {
-    height: 56,
+    height: 52,
     borderRadius: radius.full,
     backgroundColor: colors.primary,
     alignItems: 'center',
@@ -103,10 +123,10 @@ const styles = StyleSheet.create({
   primaryBtnText: {
     ...typography.label,
     color: colors.white,
-    fontSize: 16,
+    fontSize: 15,
   },
   secondaryBtn: {
-    height: 56,
+    height: 52,
     borderRadius: radius.full,
     backgroundColor: colors.primarySoft,
     alignItems: 'center',
@@ -116,7 +136,7 @@ const styles = StyleSheet.create({
   secondaryBtnText: {
     ...typography.label,
     color: colors.primaryDark,
-    fontSize: 16,
+    fontSize: 15,
   },
   btnDisabled: {
     opacity: 0.45,
@@ -131,10 +151,10 @@ const styles = StyleSheet.create({
     letterSpacing: 0.6,
   },
   fieldRow: {
-    minHeight: 56,
-    borderRadius: radius.md,
+    minHeight: 52,
+    borderRadius: radius.sm,
     backgroundColor: colors.surface,
-    borderWidth: 1,
+    borderWidth: 1.5,
     borderColor: colors.line,
     paddingHorizontal: spacing.md,
     flexDirection: 'row',

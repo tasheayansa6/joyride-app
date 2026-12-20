@@ -5,6 +5,7 @@ import type { NativeStackNavigationProp } from '@react-navigation/native-stack'
 import { useSafeAreaInsets } from 'react-native-safe-area-context'
 import { trips } from '../data'
 import type { RootStackParamList } from '../navigation/types'
+import { PageTitle } from '../components/ui'
 import { colors, radius, spacing, typography } from '../theme'
 
 export function ActivityScreen() {
@@ -20,7 +21,7 @@ export function ActivityScreen() {
         paddingHorizontal: spacing.lg,
       }}
     >
-      <Text style={styles.title}>Activity</Text>
+      <PageTitle>Activity</PageTitle>
       <Text style={styles.sub}>Your recent Joy Ride trips</Text>
 
       {trips.map((trip) => (
@@ -61,7 +62,6 @@ export function ActivityScreen() {
 
 const styles = StyleSheet.create({
   root: { flex: 1, backgroundColor: colors.canvas },
-  title: { ...typography.display, fontSize: 32, color: colors.ink },
   sub: { ...typography.body, color: colors.muted, marginBottom: spacing.lg, marginTop: 4 },
   card: {
     flexDirection: 'row',

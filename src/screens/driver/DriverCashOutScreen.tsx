@@ -82,7 +82,7 @@ const styles = StyleSheet.create({
     padding: spacing.lg,
     gap: 4,
   },
-  tiny: { ...typography.caption, color: '#caa' },
+  tiny: { ...typography.caption, color: colors.mutedOnDarkDim },
   amount: { ...typography.display, color: colors.lime },
   label: {
     ...typography.caption,
